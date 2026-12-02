@@ -30,7 +30,7 @@ Applied statistician, Math & Statistics @ Purdue (BSc, May 2027). I build foreca
 ## Recent
 
 - **Akuna Capital Virtual Quant Trading Challenge 2026** - 18.00/20, zero bankruptcies across 20 sessions
-- **Jump Trading Probability Cup** - top 20% of 343 forecasters (+2.8 RBP vs. crowd)
+- **Jump Trading Probability Cup** - better than 80% of forecasters (343 settled forecasts, +2.79 RBP vs. crowd)
 - **Hotkeys Holding LLC** - SWE Intern (Feb – May 2025): low-latency RAG retrieval, WebSockets inference pipeline
 
 ## Writing
