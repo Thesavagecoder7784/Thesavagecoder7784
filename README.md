@@ -16,11 +16,11 @@ Math & Statistics @ Purdue (BSc, May 2027). Quantitative finance, prediction mar
 
 🏎️ **QuantF1** Hierarchical Bayesian analysis of driver vs. car in Formula 1 across 76,065 fuel-corrected race laps (2022–25). Main result: cross-team driver skill is structurally non-identified in this era. Only 9 of 31 drivers changed constructors, leaving a teammate graph with zero independent cycles; leave-one-mover-out swings the driver share across [47.1, 71.0]% while deleting 970 random laps moves it by 0.2 pp. What survives: 14 of 28 teammate pairs credibly separable against a null calling 1.9, validated externally against qualifying gaps. States plainly what the data cannot support rather than forcing a point estimate. Paper in revision, targeting stat.AP (Fall 2026). Repo opens on submission.
 
-📊 **[Quant-Finance](https://github.com/Thesavagecoder7784/Quant-Finance)** Implementation library: option pricing through exotics, credit risk, factor models, portfolio optimization, and time-series baselines benchmarked against Kalshi markets, with a paper-trading harness built on GitHub Actions.
+📊 **[Quant-Finance](https://github.com/Thesavagecoder7784/Quant-Finance)** Implementation library: option pricing through exotics, credit risk, factor models, portfolio optimization, and time-series analytics.
 
 📈 **[TSA-Kalshi](https://github.com/ubean-nn/trading-on-Kalshi-w-ML) (ML@Purdue)** Forecasting for Kalshi's weekly TSA checkpoint contracts. Owned the ARIMA/SARIMAX baseline and walk-forward harness: R² 0.67, 95.9% out-of-sample interval coverage, quarter-Kelly sizing. Finding: retraining frequency matters more than model complexity for this series.
 
-🩺 **[Neurosymbolic-AI-Disease-Predictor](https://github.com/Thesavagecoder7784/Neurosymbolic-AI-Disease-Predictor)** Symptom-to-diagnosis inference combining neural pattern recognition with symbolic clinical reasoning. Containerized via Docker with CI/CD for reproducible deployment.
+🩺 **[Neurosymbolic-AI-Disease-Predictor](https://github.com/Thesavagecoder7784/Neurosymbolic-AI-Disease-Predictor)** Symptom-to-diagnosis inference combining neural pattern recognition with symbolic clinical reasoning. Containerized via Docker.
 
 🎬 **[DeepLearningforMovieRecommendation](https://github.com/Thesavagecoder7784/DeepLearningforMovieRecommendation)** Hybrid recommender combining collaborative and content-based filtering, addressing cold-start and sparsity. Cited in Lavreniuk and Potapova (2025), Applied Information Technologies.
 
