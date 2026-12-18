@@ -1,6 +1,6 @@
 # Prabhat M
 
-Applied statistician, Math & Statistics @ Purdue (BSc, May 2027). I build forecasting and measurement systems on noisy real-world data, and I test them hard enough to know which results hold. Open to full-time data science and forecasting roles, 2027.
+Applied statistician, Math & Statistics @ Purdue (BSc, May 2027). I build probabilistic forecasts and grade them in public against live markets. Open to full-time quantitative research, forecasting and risk roles from mid-2027.
 
 ### Currently
 - **QuantF1** - finishing the methodology paper for arXiv (stat.AP)
@@ -16,7 +16,7 @@ Applied statistician, Math & Statistics @ Purdue (BSc, May 2027). I build foreca
 
 📈 **[TSA-Kalshi](https://github.com/ubean-nn/trading-on-Kalshi-w-ML) (ML@Purdue)** Forecasting for Kalshi's weekly TSA checkpoint contracts. Owned the ARIMA/SARIMAX baseline and walk-forward harness: R² 0.67, 95.9% out-of-sample interval coverage, quarter-Kelly sizing. Finding: retraining frequency matters more than model complexity for this series.
 
-🗳️ **SIG Predictions Cup (Midterms 2026)** Automated trading system for Susquehanna's prediction-market tournament: 230 binary House, Senate, governor and chamber-control contracts, priced in real time against Kalshi and Polymarket, run as five services on an Azure VM with a drawdown kill switch and an incident log. Strategy pre-registered before trading scaled; every later change is a dated amendment with a target metric, and two were withdrawn on their own data. Main finding: SIG priced longshots about 4c above the reference venues and favourites about 4c below, against under 1c between Kalshi and Polymarket themselves. Finished 458th of 1,969 traders.
+🗳️ **SIG Predictions Cup (Midterms 2026)** Automated trading system for Susquehanna's simulated prediction-market competition for university students: 230 binary House, Senate, governor and chamber-control contracts, priced in real time against Kalshi and Polymarket, run as five services on an Azure VM with a drawdown kill switch and an incident log. Strategy pre-registered before trading scaled; every later change is a dated amendment with a target metric, and two were withdrawn on their own data. Main finding: SIG priced longshots about 4c above the reference venues and favourites about 4c below, against under 1c between Kalshi and Polymarket themselves. Finished 458th of 1,969 traders.
 
 📊 **[Quant-Finance](https://github.com/Thesavagecoder7784/Quant-Finance)** Implementation library: option pricing through exotics, credit risk, factor models, portfolio optimization, and time-series analytics.
 
