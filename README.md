@@ -1,6 +1,6 @@
 # Prabhat M
 
-Applied statistician, Math & Statistics @ Purdue (BSc, May 2027). I build forecasting and measurement systems on noisy real-world data, and I test them hard enough to know which results hold. Open to full-time data science and forecasting roles, 2027.
+Applied statistician, Math & Statistics @ Purdue (BSc, May 2027). I build probabilistic forecasts and grade them in public against live markets. Open to full-time quantitative research, forecasting and risk roles from mid-2027.
 
 ### Currently
 - **QuantF1** - finishing the methodology paper for arXiv (stat.AP)
